@@ -1,0 +1,4 @@
+interface:
+  display_name: "Segurança de apps"
+  short_description: "Planeje, verifique e documente a segurança do seu app"
+  default_prompt: "Use $seguranca-de-apps para revisar meu aplicativo antes da publicação. Separe evidências, riscos e pendências, sem alterar a produção."
